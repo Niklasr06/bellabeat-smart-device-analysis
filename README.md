@@ -164,16 +164,15 @@ bellabeat-smart-device-analysis/
 │   ├── hourlySteps_merged.csv
 │   └── bellabeat_cleaned.csv
 │
+├── docs/
+│   └── Bellabeat_Smart_Device_Usage_Analysis.png
+│
 ├── notebooks/
 │   └── bellabeat_analysis.ipynb
 │
-├── dashboard/
-│   └── bellabeat_dashboard.twb
-│
-├── images/
-│   └── dashboard.png
-│
-└── README.md
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 ---
