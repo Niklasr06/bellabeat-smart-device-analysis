@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# macOS Files
+.DS_Store
